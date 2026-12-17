@@ -4,7 +4,7 @@ import { connect } from "cloudflare:sockets";
 
 // How to generate your own UUID:
 // [Windows] Press "Win + R", input cmd and run:  Powershell -NoExit -Command "[guid]::NewGuid()"
-let userID = "86c50e3a-5b87-49dd-bd20-03c7f2735e40";
+let userID ="0d7c1bdf-d43c-4bad-ba4d-59f251941c5c";
 
 const proxyIPs = [""];
 const cn_hostnames = [''];
